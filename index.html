@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#210006">
+<title>M&M STORE | أناقتك لها حكاية</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="intro" id="intro">
+  <div class="intro-glow"></div>
+  <div class="logo-stage" aria-label="M&M Store">
+    <img class="logo-piece piece-a" src="assets/mm-logo.png" alt="">
+    <img class="logo-piece piece-b" src="assets/mm-logo.png" alt="">
+    <img class="logo-piece piece-c" src="assets/mm-logo.png" alt="">
+    <img class="logo-piece piece-d" src="assets/mm-logo.png" alt="">
+    <img class="logo-full" src="assets/mm-logo.png" alt="M&M Store logo">
+  </div>
+  <p class="intro-caption">YOUR STYLE. YOUR STORY.</p>
+  <div class="loading-line"><span></span></div>
+</div>
+<div class="cursor-glow"></div>
+<header class="site-header">
+  <a class="brand" href="#home"><img src="assets/mm-logo.png" alt="M&M Store"><span>M&M <b>STORE</b></span></a>
+  <button class="menu-toggle" aria-label="فتح القائمة">☰</button>
+  <nav class="nav">
+    <a class="active" href="#home">الرئيسية</a><a href="#collections">التشكيلات</a><a href="#new">وصل حديثاً</a><a href="#about">عن المتجر</a><a href="#contact">تواصل معنا</a>
+  </nav>
+  <div class="header-actions"><button class="icon-btn" id="searchBtn" title="بحث">⌕</button><button class="icon-btn bag" id="bagBtn" title="سلة التسوق">♧ <i id="cartCount">0</i></button></div>
+</header>
+<main>
+<section class="hero section" id="home">
+  <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+  <div class="hero-copy reveal">
+    <span class="eyebrow"><i></i> COLLECTION • 2026</span>
+    <h1>أناقتك<br><em>لها حكاية.</em></h1>
+    <p>اختاري القطعة اللي تشبهك، وخلي كل إطلالة تحكي عنك بطريقتك.</p>
+    <div class="hero-buttons"><a class="btn primary" href="#collections">اكتشفي التشكيلة <span>↙</span></a><a class="text-link" href="#new">تسوقي الجديد <span>←</span></a></div>
+    <div class="hero-stats"><div><strong>01</strong><small>ستايلك أولاً</small></div><div><strong>∞</strong><small>تفاصيل بلا حدود</small></div></div>
+  </div>
+  <div class="hero-visual reveal">
+    <div class="visual-frame"><div class="frame-shine"></div><img src="assets/mm-logo.png" alt="M&M Store emblem" class="hero-emblem"><div class="fashion-word">M&M<br><span>FASHION HOUSE</span></div></div>
+    <div class="floating-tag tag-top">NEW<br><b>DROP</b></div><div class="floating-tag tag-bottom">MADE<br>FOR YOU ♡</div>
+    <div class="spark spark1">✦</div><div class="spark spark2">✧</div><div class="spark spark3">✦</div>
+  </div>
+  <div class="scroll-note"><span></span> اسحبي للأسفل</div>
+</section>
+<section class="ticker"><div class="ticker-track"><span>M&M STORE</span> ✦ <span>YOUR STYLE YOUR STORY</span> ✦ <span>NEW SEASON</span> ✦ <span>M&M STORE</span> ✦ <span>YOUR STYLE YOUR STORY</span> ✦ <span>NEW SEASON</span> ✦</div></section>
+<section class="section collections" id="collections">
+  <div class="section-heading reveal"><div><span class="eyebrow">SHOP BY MOOD</span><h2>اختاري <em>ستايلك</em></h2></div><p>كل مجموعة معمولة علشان تكمّل شخصيتك.</p></div>
+  <div class="category-grid">
+    <a class="category-card cat-one reveal" href="#new" data-category="كل المنتجات"><div class="cat-number">01 / 03</div><div class="cat-art art-dress"><span class="art-ring"></span><span class="art-shape">M</span></div><div class="cat-info"><h3>الكلاسيك الأنيق</h3><span>قطع راقية لكل وقت ↙</span></div></a>
+    <a class="category-card cat-two reveal" href="#new" data-category="كاجوال"><div class="cat-number">02 / 03</div><div class="cat-art art-casual"><span class="art-ring"></span><span class="art-shape">♡</span></div><div class="cat-info"><h3>كاجوال يومك</h3><span>راحة بلمسة مختلفة ↙</span></div></a>
+    <a class="category-card cat-three reveal" href="#new" data-category="إكسسوارات"><div class="cat-number">03 / 03</div><div class="cat-art art-access"><span class="art-ring"></span><span class="art-shape">✦</span></div><div class="cat-info"><h3>لمساتك الخاصة</h3><span>تفاصيل بتفرق ↙</span></div></a>
+  </div>
+</section>
+<section class="section products" id="new">
+  <div class="section-heading reveal"><div><span class="eyebrow">THE LATEST EDIT</span><h2>وصل <em>حديثاً</em></h2></div><div class="filters"><button class="filter active" data-filter="all">الكل</button><button class="filter" data-filter="classic">كلاسيك</button><button class="filter" data-filter="casual">كاجوال</button><button class="filter" data-filter="accessory">إكسسوارات</button></div></div>
+  <div class="product-grid" id="productGrid">
+    <article class="product-card reveal" data-type="classic"><div class="product-image p1"><span class="product-badge">NEW</span><div class="product-illustration coat">M</div><button class="quick-add" data-name="فستان روز" data-price="850">+ أضيفي للسلة</button></div><div class="product-meta"><div><h3>فستان روز</h3><small>Classic Collection</small></div><strong>850 ج.م</strong></div></article>
+    <article class="product-card reveal" data-type="casual"><div class="product-image p2"><span class="product-badge">BEST SELLER</span><div class="product-illustration top">♡</div><button class="quick-add" data-name="طقم يومي" data-price="720">+ أضيفي للسلة</button></div><div class="product-meta"><div><h3>طقم يومي</h3><small>Everyday Edit</small></div><strong>720 ج.م</strong></div></article>
+    <article class="product-card reveal" data-type="classic"><div class="product-image p3"><div class="product-illustration jacket">M&M</div><button class="quick-add" data-name="جاكيت ناعم" data-price="990">+ أضيفي للسلة</button></div><div class="product-meta"><div><h3>جاكيت ناعم</h3><small>Soft Tailoring</small></div><strong>990 ج.م</strong></div></article>
+    <article class="product-card reveal" data-type="accessory"><div class="product-image p4"><span class="product-badge">LIMITED</span><div class="product-illustration bag">✦</div><button class="quick-add" data-name="شنطة ميني" data-price="540">+ أضيفي للسلة</button></div><div class="product-meta"><div><h3>شنطة ميني</h3><small>Finishing Touch</small></div><strong>540 ج.م</strong></div></article>
+  </div>
+  <div class="center"><button class="outline-btn" id="moreBtn">شاهدي كل القطع <span>↙</span></button></div>
+</section>
+<section class="editorial section" id="about"><div class="editorial-art reveal"><div class="editorial-circle"></div><img src="assets/mm-logo.png" alt="M&M"><span class="vertical-label">MOMENTS IN STYLE</span></div><div class="editorial-copy reveal"><span class="eyebrow">A LITTLE ABOUT US</span><h2>مش مجرد لبس…<br><em>دي حكايتك.</em></h2><p>M&M STORE مساحة للأناقة اللي بتبدأ من إحساسك. بنحب التفاصيل، الألوان، والقطع اللي تخليكي واثقة في كل خطوة.</p><a href="#contact" class="text-link">خلينا نبدأ حكايتك <span>←</span></a><div class="signature">M&M <small>STORE</small></div></div></section>
+<section class="contact section" id="contact"><div class="contact-panel reveal"><div><span class="eyebrow">LET'S CONNECT</span><h2>جاهزة لإطلالة<br><em>جديدة؟</em></h2><p>تابعينا واسألينا عن المقاسات، الألوان، وكل جديد.</p></div><a class="btn primary" href="https://wa.me/" target="_blank" rel="noreferrer">تواصلي معنا على واتساب ↗</a><div class="contact-deco">M&M</div></div></section>
+</main>
+<footer><a class="footer-logo" href="#home">M&M STORE</a><span>© 2026 M&M STORE — MADE WITH LOVE ♡</span><a href="#home">للأعلى ↑</a></footer>
+<div class="toast" id="toast">اتضافت القطعة لسلتك ♡</div>
+<div class="modal" id="searchModal"><div class="modal-box"><button class="close-modal" id="closeSearch">×</button><span class="eyebrow">FIND YOUR STYLE</span><h3>بتدوري على إيه؟</h3><input id="searchInput" placeholder="اكتبي اسم القطعة..."><p id="searchResult"></p></div></div>
+<div class="modal" id="cartModal"><div class="modal-box"><button class="close-modal" id="closeCart">×</button><span class="eyebrow">YOUR BAG</span><h3>سلة التسوق</h3><div id="cartItems">لسه السلة فاضية ♡</div><div class="cart-total">الإجمالي: <b id="cartTotal">0</b> ج.م</div><button class="btn primary" id="checkout">تأكيد الطلب</button></div></div>
+<script src="script.js"></script>
+</body></html>
